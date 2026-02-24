@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I’m Thea 👋
 
-<!--
-**theahegde/theahegde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a CS + Math + Economics student focused on AI, cybersecurity, and risk analysis.  
+I’m interested in how real systems behave in practice — where things break, how risk shows up, and how to design for reliability and security from the start.
 
-Here are some ideas to get you started:
+Right now, I’m building practical projects and using them to get better at writing clean code, thinking about edge cases, and understanding system behavior. I care about projects that are simple, useful, and explainable!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I’m working on**
+- Applying AI concepts to real problems  
+- Learning how security risks show up in software systems  
+- Improving debugging, testing, and code structure  
+- Turning class concepts into working projects
+
+**Tech**
+Python · SQL · Git/GitHub · Power BI · Prolog
+
+If you’re curious about how I think, check out a repo — most projects include notes on what I learned and what I’d improve next. 🚀
+
